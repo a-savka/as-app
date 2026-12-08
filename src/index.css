@@ -1,0 +1,52 @@
+/* Глобальные стили лендинга. Цвета берём из токенов as-ui-lib (--ui-*) */
+html {
+  scroll-behavior: smooth;
+  /* место под липкую шапку при переходе по якорям */
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background-color: var(--ui-color-surface-alt);
+}
+
+.section-header {
+  max-width: 640px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.section-title {
+  margin: 12px 0;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+}
+
+.section-subtitle {
+  margin: 0;
+  font-size: 17px;
+  color: var(--ui-color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 56px 0;
+  }
+}

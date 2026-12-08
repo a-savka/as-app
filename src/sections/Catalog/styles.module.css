@@ -1,0 +1,44 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.order {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.orderImage {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: var(--ui-radius-sm);
+}
+.orderPrice {
+  color: var(--ui-color-text-muted);
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.count {
+  min-width: 24px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.total {
+  margin-top: 16px;
+  font-size: 18px;
+  text-align: right;
+}

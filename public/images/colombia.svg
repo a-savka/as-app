@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8b4a0"/>
+  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="260" r="70" fill="#000000" opacity="0.06"/>
+  <path d="M140 70 h120 l14 190 h-148 z" fill="#8f3b2b"/>
+  <path d="M140 70 h120 l-6 -18 h-108 z" fill="#000000" opacity="0.25"/>
+  <rect x="160" y="130" width="80" height="70" rx="8" fill="#fbf7f2"/>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#8f3b2b">ЗЕРНО</text>
+  <text x="200" y="184" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6f5f53">Колумбия</text>
+  <ellipse cx="96" cy="210" rx="14" ry="20" fill="#5a321b" transform="rotate(25 96 210)"/>
+  <ellipse cx="310" cy="220" rx="12" ry="18" fill="#5a321b" transform="rotate(-20 310 220)"/>
+</svg>
