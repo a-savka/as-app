@@ -43,7 +43,7 @@ const Hero = () => {
         </div>
         <img
           className={styles.image}
-          src="/images/hero.svg"
+          src={`${import.meta.env.BASE_URL}images/hero.svg`}
           alt="Чашка горячего кофе"
           width={480}
           height={420}

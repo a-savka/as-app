@@ -21,7 +21,12 @@ const Header = (props: IProps) => {
       variant="transparent"
       logo={
         <a href="#top" className={styles.logo}>
-          <img src="/favicon.svg" alt="" width={32} height={32} />
+          <img
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=""
+            width={32}
+            height={32}
+          />
           Зерно
         </a>
       }
