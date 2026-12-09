@@ -3,8 +3,8 @@
 Одностраничный лендинг обжарочной мастерской кофе. Интерфейс полностью собран из компонентов
 библиотеки [as-ui-lib](https://www.npmjs.com/package/as-ui-lib), подключённой как NPM-зависимость.
 
-- **Лендинг (деплой):** https://<landing-project>.vercel.app
-- **Storybook библиотеки:** https://<storybook-project>.vercel.app
+- **Лендинг (деплой):** https://a-savka.github.io/as-app/
+- **Storybook библиотеки:** https://a-savka.github.io/as-ui-lib
 - **Репозиторий библиотеки:** https://github.com/a-savka/as-ui-lib
 
 ## Секции и используемые компоненты
