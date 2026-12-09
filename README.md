@@ -5,7 +5,7 @@
 
 - **Лендинг (деплой):** https://<landing-project>.vercel.app
 - **Storybook библиотеки:** https://<storybook-project>.vercel.app
-- **Репозиторий библиотеки:** https://github.com/<github-user>/as-ui-lib
+- **Репозиторий библиотеки:** https://github.com/a-savka/as-ui-lib
 
 ## Секции и используемые компоненты
 
